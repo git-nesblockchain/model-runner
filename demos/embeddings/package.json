@@ -15,9 +15,9 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.22.1",
+    "express": "^4.22.3",
     "cors": "^2.8.5",
     "ignore": "^5.3.0",
-    "glob": "^11.1.0"
+    "glob": "^14.0.6"
   }
 }
